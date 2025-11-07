@@ -1,0 +1,10 @@
+Start with creating a Resource Group -
+
+az group create --name demo --location westus2
+
+Create VM with Vnet- -
+
+az vm create   --resource-group demo   --name test-demo-vm   --image Ubuntu2204   --vnet-name test-demo-vnet   --subnet example-subnet --size Standard_B1s     --generate-ssh-keys   --output json   --verbose
+
+Delete the Resource Group to delete all the resources
+az group delete --name demo
